@@ -58,139 +58,173 @@ Note:
 
 <details>
 <summary>Classic</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/solid.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/light.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/thin.css">
 ```
+
 </details>
 
 <details>
 <summary>Duotone</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/duotone.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/duotone-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/duotone-light.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/duotone-thin.css">
 ```
+
 </details>
 
 <details>
 <summary>Sharp</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-solid.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-light.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-thin.css">
 ```
+
 </details>
 
 <details>
 <summary>Sharp Duotone</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-duotone-solid.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-duotone-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-duotone-light.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/sharp-duotone-thin.css">
 ```
+
 </details>
 
 <details>
 <summary>Brands</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/brands.css">
 ```
+
 </details>
 
 <details>
 <summary>Chisel</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/chisel-regular.css">
 ```
+
 </details>
 
 <details>
 <summary>Etch</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/etch-solid.css">
 ```
+
 </details>
 
 <details>
 <summary>Graphite</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/graphite-thin.css">
 ```
+
 </details>
 
 <details>
 <summary>Jelly</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/jelly-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/jelly-duo-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/jelly-fill-regular.css">
 ```
+
 </details>
 
 <details>
 <summary>Mosaic</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/mosaic-solid.css">
 ```
+
 </details>
 
 <details>
 <summary>Notdog</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/notdog-solid.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/notdog-duo-solid.css">
 ```
+
 </details>
 
 <details>
 <summary>Pixel</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/pixel-regular.css">
 ```
+
 </details>
 
 <details>
 <summary>Slab</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/slab-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/slab-press-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/slab-duo-regular.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/slab-press-duo-regular.css">
 ```
+
 </details>
 
 <details>
 <summary>Thumbprint</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/thumbprint-light.css">
 ```
+
 </details>
 
 <details>
 <summary>Utility</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/utility-semibold.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/utility-fill-semibold.css">
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/utility-duo-semibold.css">
 ```
+
 </details>
 
 <details>
 <summary>Vellum</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/vellum-solid.css">
 ```
+
 </details>
 
 <details>
 <summary>Whiteboard</summary>
+
 ```html
     <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v7.3.1/css/whiteboard-semibold.css">
 ```
+
 </details>
