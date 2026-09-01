@@ -2,7 +2,7 @@
 
 ![thumbnail](<./Font Awesome Pro Free Thumbnail.png>)
 
-Automatically obtain the latest Pro CDN of Font Awesome icons for free (for educational purpose and personal testing only)
+Automatically obtain the latest Pro/Pro+ Font Awesome icons for free (for educational purpose and personal testing only)
 
 ## Author's Note
 
@@ -13,6 +13,13 @@ Only use this for personal testing or previewing the way your websites look with
 
 ## Usage
 
+### Quick Download
+Quickly download all the css files and other files used by the css:
+```bash
+python fa_pro.py
+```
+
+### Manual
 Latest release: v7.3.1
 
 ```bash
