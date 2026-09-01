@@ -57,12 +57,10 @@ jobs:
                       exit 1
                   fi
 
-                  # Build replacement HTML line and put it into README
-                  # REPLACEMENT="<link rel=\"stylesheet\" href=\"https://example.com/releases/v$LATEST_TAG/css/all.css\">"
-                  sed -i -E '/^```/,/^```/ s|(https://site-assets.fontawesome.com/releases/)v[0-9.]+(/svgs-full/)|\1v'"$LATEST_TAG"'\2|g' README.md
-                  sed -i -E '/^```/,/^```/ s|(https://site-assets.fontawesome.com/releases/)v[0-9.]+(/svgs/)|\1v'"$LATEST_TAG"'\2|g' README.md
+                  # Replace version in all site-assets URLs
+                  sed -i -E 's|(https://site-assets\.fontawesome\.com/releases/v)[0-9.]+|\1'"$LATEST_TAG"'|g' README.md
+                  # Replace version in "Latest release:" text
                   sed -i -E "s|^(Latest release:).*$|\1 v$LATEST_TAG|" README.md
-                  sed -i -E '/^```/,/^```/ s|(href="https://site-assets.fontawesome.com/releases/)v[0-9.]+([^"]*")|\1v'"$LATEST_TAG"'\2|g' README.md
                   
                   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
                   git config user.name "github-actions[bot]"

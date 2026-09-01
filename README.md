@@ -16,22 +16,25 @@ Only use this for personal testing or previewing the way your websites look with
 Latest release: v7.3.1
 
 ```bash
-curl -o all.css -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.0.1/css/all.css
+curl -o all.css -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.3.1/css/all.css
 ```
 ```html
     <link rel="stylesheet" href="all.css">
 ```
+NOTE: Font Awesome changed the way css is loaded, it will only load the actual css content if the Referer comes from their official website. You can still use the individual family icon css links, but for some files like all.css and svg icons, you need to use `curl`.
+
+Make sure to download all the `url(...)` inside the css using curl too.
 
 Some icon families may not work with the `all.css`, try using the specific family (scroll down)
 
 To obtain an individual icon's svg directly:
 
-```
-https://site-assets.fontawesome.com/releases/v7.3.1/svgs-full/{icon-family}-{style}/{icon-name}.svg
+```bash
+curl -o {icon-name}.svg -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.3.1/svgs-full/{icon-family}-{style}/{icon-name}.svg
 ```
 
-```
-https://site-assets.fontawesome.com/releases/v7.3.1/svgs/{icon-family}-{style}/{icon-name}.svg
+```bash
+curl -o {icon-name}.svg -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.3.1/svgs/{icon-family}-{style}/{icon-name}.svg
 ```
 
 Note:
@@ -39,12 +42,12 @@ Note:
 * List of available icon families and their styles: <https://docs.fontawesome.com/web/dig-deeper/styles>
 * Replace `{icon-family}` with the `kebab-case` form of an icon family, in lowercase
   * Exception: Classic: `classic-` is omitted
-    * e.g Classic, Solid, globe-stand: `https://site-assets.fontawesome.com/releases/v7.0.1/svgs-full/solid/globe-stand.svg`
+    * e.g Classic, Solid, globe-stand: `curl -o globe-stand.svg -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.0.1/svgs-full/solid/globe-stand.svg`
 * Replace `{style}` with a family's style, in lowercase
   * Exception: Duotone Solid: `-solid` is omitted
-    * e.g Duotone, Solid, globe-stand: `https://site-assets.fontawesome.com/releases/v7.0.1/svgs-full/duotone/globe-stand.svg`
+    * e.g Duotone, Solid, globe-stand: `curl -o globe-stand.svg -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.0.1/svgs-full/duotone/globe-stand.svg`
 * Replace `{icon-name}` with the icon name found in FA's website
-* Example: Sharp Duotone, Light, global-stand: `https://site-assets.fontawesome.com/releases/v7.0.1/svgs/sharp-duotone-light/globe-stand.svg`
+* Example: Sharp Duotone, Light, global-stand: `curl -o global-stand.svg -H "Referer: https://fontawesome.com" https://site-assets.fontawesome.com/releases/v7.0.1/svgs/sharp-duotone-light/globe-stand.svg`
 
 <details>
 <summary>Classic</summary>
