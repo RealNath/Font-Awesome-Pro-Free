@@ -14,10 +14,20 @@ Only use this for personal testing or previewing the way your websites look with
 ## Usage
 
 ### Quick Download
-Quickly download all the css files and other files used by the css:
-```bash
-python fa_pro.py
-```
+Quickly download all the css files and other files used by the css, using one of the method below.  
+* PowerShell (Windows ootb, Mac & Linux needs installation):
+    ```bash
+    pwsh fa_pro.ps1
+    ```
+* Bash (Linux, might not work properly on Mac):
+    ```bash
+    chmod +x fa_mod.sh
+    bash fa_pro.sh
+    ```
+* Python (Windows, Mac, Linux):
+    ```bash
+    python fa_pro.py
+    ```
 
 ### Manual
 Latest release: v7.3.1
