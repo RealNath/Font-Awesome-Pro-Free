@@ -15,18 +15,24 @@ Only use this for personal testing or previewing the way your websites look with
 
 ### Quick Download
 Quickly download all the css files and other files used by the css, using one of the method below.  
-* PowerShell (Windows ootb, Mac & Linux needs installation):
-    ```bash
+* PowerShell (Windows natively, Mac & Linux needs installation):
+    ```powershell
+    curl.exe -o fa_pro.ps1 https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.ps1
+    # Windows
+    powershell -ExecutionPolicy Bypass -File fa_pro.ps1
+    # Mac, Linux
     pwsh fa_pro.ps1
     ```
-* Bash (Linux, might not work properly on Mac):
+* Bash (Linux, may not work properly on Mac):
     ```bash
-    chmod +x fa_mod.sh
-    bash fa_pro.sh
+    curl -o fa_pro.sh https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.sh
+    chmod +x fa_pro.sh
+    ./fa_pro.sh
     ```
-* Python (Windows, Mac, Linux):
+* Python (cross-platform):
     ```bash
-    python fa_pro.py
+    curl -o fa_pro.py https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.py
+    python3 fa_pro.py
     ```
 
 ### Manual
