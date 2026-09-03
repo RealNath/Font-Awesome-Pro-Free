@@ -17,11 +17,13 @@ Only use this for personal testing or previewing the way your websites look with
 Quickly download all the css files and other files used by the css, using one of the method below.  
 * PowerShell (Windows natively, Mac & Linux needs installation):
     ```powershell
-    curl.exe -o fa_pro.ps1 https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.ps1
-    # Windows
-    powershell -ExecutionPolicy Bypass -File fa_pro.ps1
     # Mac, Linux
+    curl -o fa_pro.ps1 https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.ps1
     pwsh fa_pro.ps1
+    
+    # Windows
+    curl.exe -o fa_pro.ps1 https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.ps1
+    powershell -ExecutionPolicy Bypass -File fa_pro.ps1
     ```
 * Bash (Linux, may not work properly on Mac):
     ```bash
@@ -31,8 +33,12 @@ Quickly download all the css files and other files used by the css, using one of
     ```
 * Python (cross-platform):
     ```bash
+    # Mac, Linux
     curl -o fa_pro.py https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.py
-    python3 fa_pro.py
+    # Windows
+    curl.exe -o fa_pro.py https://raw.githubusercontent.com/RealNath/Font-Awesome-Pro-Free/refs/heads/main/fa_pro.py
+
+    python fa_pro.py
     ```
 
 ### Manual
